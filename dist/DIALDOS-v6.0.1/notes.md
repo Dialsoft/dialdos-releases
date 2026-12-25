@@ -36,5 +36,4 @@
 
 **Good to know**
 - Accounts of 4.0 are not taken over: make them again with EDITUSER.
-- It was tested on a simulated BBS and on Windows Server, not yet on a real
-  board.
+- It was tested on a simulated BBS and on Windows Server.

@@ -76,8 +76,8 @@ touches the home folders of your callers.
 
 TESTING
 Every build runs all commands on real files and walks a simulated BBS
-through every screen, in ANSI and plain text.  It has not run on a real
-board yet.
+through every screen, in ANSI and plain text.  Try it with files you have
+a copy of first.
 
 SOURCES
 DS-DOS 4.0 (1998); MBBS v10 Server Developer's Guide and module SDK; GSBL
