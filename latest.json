@@ -1,0 +1,14 @@
+{
+  "name": "DIALDOS",
+  "description": "DS-DOS: a DOS prompt on your BBS, for the Sysop and for callers you choose",
+  "version": "6.0.1",
+  "tag": "DIALDOS-v6.0.1",
+  "published": "2026-12-25",
+  "setup": "https://github.com/Dialsoft/dialdos-releases/releases/download/DIALDOS-v6.0.1/DIALDOS-v6.0.1-Setup.exe",
+  "setup_size": 410905,
+  "zip": "https://github.com/Dialsoft/dialdos-releases/releases/download/DIALDOS-v6.0.1/DIALDOS-v6.0.1.zip",
+  "zip_size": 148332,
+  "release": "https://github.com/Dialsoft/dialdos-releases/releases/tag/DIALDOS-v6.0.1",
+  "notes": "https://raw.githubusercontent.com/Dialsoft/dialdos-releases/main/RELEASE_NOTES.md",
+  "install": "https://raw.githubusercontent.com/Dialsoft/dialdos-releases/main/INSTALL.TXT"
+}
