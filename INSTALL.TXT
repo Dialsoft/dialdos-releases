@@ -1,4 +1,4 @@
-DIALDOS  DS-DOS Shell for The Major BBS v10            Install Guide  v6.0.1
+DIALDOS  DS-DOS Shell for The Major BBS v10            Install Guide  v6.1.1
 ==========================================================================
 
 A DOS prompt on your BBS: for you, on every drive of the computer, and for
@@ -12,7 +12,7 @@ WHAT YOU NEED
 
 OPTION A: INSTALLER (easiest)
 1. Shut the BBS down completely.
-2. Double-click DIALDOS-v6.0.1-Setup.exe.
+2. Double-click DIALDOS-v6.1.1-Setup.exe.
    Windows may say "Windows protected your PC" because the file is new
    and unsigned: click "More info", then "Run anyway".
 3. Check the folder (C:\BBSV10) and click Install.
@@ -22,7 +22,7 @@ OPTION B: ZIP
 1. Shut the BBS down completely.
 2. Upgrading?  Copy C:\BBSV10\DIALDOS.MSG to C:\BBSV10\DIALDOS\OLD.MSG and
    delete C:\BBSV10\DIALDOS.MCV.
-3. Unzip DIALDOS-v6.0.1.zip into C:\BBSV10, keeping the folders.
+3. Unzip DIALDOS-v6.1.1.zip into C:\BBSV10, keeping the folders.
 4. Upgrading and want to keep your CNF text edits?  In C:\BBSV10 run:
      DIALDOS\DIALMRG DIALDOS\OLD.MSG DIALDOS.MSG DIALDOS.MSG
 5. Start the BBS.
@@ -41,7 +41,9 @@ FIRST STEPS
 1. Open the page as Sysop.  You get a prompt in the BBS folder.
 2. Type HELP.  HELP and a command name shows how that command is used.
 3. Type CONFIG for the settings and COLORS for the colors of files.
-4. Type EDITUSER and a User-ID to give a caller an account.  Pick a home
+4. Type DC for the file manager: two folders side by side, on a terminal
+   with ANSI.  H shows its keys.
+5. Type EDITUSER and a User-ID to give a caller an account.  Pick a home
    folder like D:\USERS\JOE; it is made if it is not there.
 
 WHO MAY DO WHAT
@@ -76,8 +78,9 @@ touches the home folders of your callers.
 
 TESTING
 Every build runs all commands on real files and walks a simulated BBS
-through every screen, in ANSI and plain text.  Try it with files you have
-a copy of first.
+through every screen, in ANSI and plain text.  The file manager is new in
+6.1.1 and has not been on a live BBS yet: try it with files you have a copy
+of first.
 
 SOURCES
 DS-DOS 4.0 (1998); MBBS v10 Server Developer's Guide and module SDK; GSBL
@@ -88,4 +91,4 @@ CREDITS
 Richard Iglar: DS-DOS 1.0 to 3.6 (1996-1997).
 Frank LaPiana, HighWaterMark: 4.0 for Windows NT (1998).
 Marc (Dialsoft): idea, design, requirements.
-Claude (Anthropic AI): 6.0 for MBBS v10.
+Claude (Anthropic AI): 6.0 for MBBS v10, and the file manager.
